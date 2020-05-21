@@ -1,4 +1,4 @@
-Welcome to the SnakeGame-pt6 wiki!
+Welcome to the SnakeGame-pt8 wiki!
 # Introduction to game
 The player controls the snake object on a plane. The snake has a fixed length, the body follows the head when the player moves the snake. The snake gains length when it eats food. The game ends when the snake runs into the obstacle.
 
