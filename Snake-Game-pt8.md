@@ -28,6 +28,7 @@ All important changes done to the source code will be documented here.
 
 ### Changed
 * Replace previous obstacle "=" symbol with "▒" symbol.
+* Allow the program to accept input from arrow key only.
 
 ## 1 May 2020
 ### Added
