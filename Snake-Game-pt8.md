@@ -24,6 +24,8 @@ All important changes done to the source code will be documented here.
 ## 20 May 2020
 ### Added
 * Love shape "♥♥" symbol
+* Added 1 more food object next to previous food object on spawn.
+
 ### Changed
 * Replace previous obstacle "=" symbol with "▒" symbol.
 
