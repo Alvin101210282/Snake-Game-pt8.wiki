@@ -29,6 +29,7 @@ All important changes done to the source code will be documented here.
 ### Changed
 * Replace previous obstacle "=" symbol with "▒" symbol.
 * Allow the program to accept input from arrow key only.
+* Obstacles will never spawn inside one another during initialization.
 
 ## 1 May 2020
 ### Added
